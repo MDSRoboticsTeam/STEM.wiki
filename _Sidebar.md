@@ -1,1 +1,1 @@
-[Resouces](Electronics-and-robotics-resources)
+[Resources](Electronics-and-robotics-resources)

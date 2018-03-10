@@ -1,5 +1,11 @@
-[Resources](Electronics-and-robotics-resources)
+* [Resources](Electronics-and-robotics-resources)
 
-[Tutorials](Tutorials)
+* [Tutorials](Tutorials)
 
-[Advanced Concepts](Advanced-Concepts)
+   * [LED - Light Emitting Diodes](https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds?_ga=2.149851646.994010673.1520689483-396385034.1503163248)
+
+   * [PWM - Pulse Width Modulation](https://learn.sparkfun.com/tutorials/pulse-width-modulation?_ga=2.112715980.994010673.1520689483-396385034.1503163248)
+
+   * Encoders (coming soon)
+
+* [Advanced Concepts](Advanced-Concepts)

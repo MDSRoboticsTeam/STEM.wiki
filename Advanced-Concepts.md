@@ -6,5 +6,5 @@
 * Interrupts (Arduino ATmega328p emphasis)
    * [Interrupt Concepts (using Arduino)](http://gammon.com.au/interrupts) 
    * [Number and performance of Arduino Interrupts](https://arduino.stackexchange.com/questions/1784/how-many-interrupt-pins-can-an-uno-handle)
-   * [PinChangeInt core Interrupt Library](http://playground.arduino.cc/Main/PinChangeInt)
+   * [PinChangeInt Interrupt Library](http://playground.arduino.cc/Main/PinChangeInt)
    * [PinChangeInterrupt manual method](https://playground.arduino.cc/Main/PinChangeInterrupt)

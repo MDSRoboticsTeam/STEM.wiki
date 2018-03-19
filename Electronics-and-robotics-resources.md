@@ -33,3 +33,8 @@ Note:  Will will eventually put together robot kit(s); from specifying what the 
 * LT Spice circuit simulator (Intermediate to Advanced):  IDE circuit simulator and analysis tool (free).  This is something you WILL use in college if you pursue a EE degree and professionally if you are a circuit designer.  There are many online tutorials to help and it is free.  If there is interest, we can make some simple circuits.
 
    * [LT Spice](http://www.linear.com/designtools/software/#LTspice)
+
+* Jungletronics has some interesting articles and tutorials for Arduino and MCUs
+   
+   * [Jungletronics](https://medium.com/jungletronics)
+   * [Git](https://github.com/giljr/Ardu_Serie)

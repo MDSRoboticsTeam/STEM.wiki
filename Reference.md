@@ -1,0 +1,1 @@
+[Resistor Color Codes](https://eepower.com/resistor-guide/resistor-standards-and-codes/resistor-color-code/)
